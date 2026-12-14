@@ -1,0 +1,9 @@
+# Staging / Preview: uncomment Disallow below when deploying a non-production staging URL
+# User-agent: *
+# Disallow: /
+
+# Production: allow full crawlability for Google Search & AI Overviews
+User-agent: *
+Allow: /
+
+Sitemap: https://chikkighar.in/sitemap.xml
