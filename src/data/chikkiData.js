@@ -5,7 +5,7 @@ export const CONFIG = {
   slogan: 'तिल गुळ घ्या, गोड गोड बोला...',
   heroHindiTitle: 'असली गुड़। कड़क स्वाद।',
   heroEnglishTitle: 'Pure Jaggery. Artisanal Crunch.',
-  whatsappNumber: '919876543210',
+  whatsappNumber: '917434099408',
   stallAddress: 'Near Narol Circle, Narol, Ahmedabad, Gujarat 382405',
   stallHoursLabel: '5:30 PM – 10:00 PM Daily (Winter & Uttarayan Season)',
   stallShortHours: '5:30 PM – 10 PM IST',
