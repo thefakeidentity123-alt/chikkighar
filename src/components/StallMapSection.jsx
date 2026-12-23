@@ -3,6 +3,15 @@
 import { useState } from 'react';
 import dynamic from 'next/dynamic';
 import { CONFIG } from '../data/chikkiData';
+import {
+  IconClock,
+  IconMap,
+  IconMapPin,
+  IconNavigation,
+  IconPhone,
+  IconSatellite,
+  IconTruck,
+} from './Icons';
 
 const NarolLeafletMap = dynamic(() => import('./NarolLeafletMap'), {
   ssr: false,
@@ -25,17 +34,23 @@ export default function StallMapSection() {
         <div className="stall-grid">
           <div className="stall-card">
             <div>
-              <div className="stall-row-label">Stall Address</div>
+              <div className="stall-row-label">
+                <IconMapPin size={14} /> Stall Address
+              </div>
               <div className="stall-row-val" id="stallAddrDisplay">
                 {CONFIG.stallAddress}
               </div>
             </div>
             <div>
-              <div className="stall-row-label">Evening Timings</div>
+              <div className="stall-row-label">
+                <IconClock size={14} /> Evening Timings
+              </div>
               <div className="stall-row-val">{CONFIG.stallHoursLabel}</div>
             </div>
             <div>
-              <div className="stall-row-label">Ahmedabad Local Delivery</div>
+              <div className="stall-row-label">
+                <IconTruck size={14} /> Ahmedabad Local Delivery
+              </div>
               <div
                 className="stall-row-val"
                 style={{
@@ -75,6 +90,7 @@ export default function StallMapSection() {
                 className="btn btn-ghost-dark btn-sm"
                 id="callStallBtn"
               >
+                <IconPhone size={16} />
                 Tap to Call Stall
               </a>
               <a
@@ -84,6 +100,7 @@ export default function StallMapSection() {
                 className="btn btn-gold btn-sm"
                 id="gmapsBtn"
               >
+                <IconNavigation size={16} />
                 Google Maps Directions
               </a>
             </div>
@@ -97,6 +114,7 @@ export default function StallMapSection() {
                 id="mapStreetBtn"
                 onClick={() => setMapMode('street')}
               >
+                <IconMap size={14} />
                 Street
               </button>
               <button
@@ -105,6 +123,7 @@ export default function StallMapSection() {
                 id="mapSatBtn"
                 onClick={() => setMapMode('satellite')}
               >
+                <IconSatellite size={14} />
                 Satellite
               </button>
             </div>

@@ -4,7 +4,10 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { ALL_ITEMS, PRODUCTS, TRUST_ITEMS } from '../data/chikkiData';
 import Header from './Header';
 import HeroDiorama from './HeroDiorama';
+import { IconAward, IconLeaf, IconShieldCheck, IconTruck } from './Icons';
 import MenuSection from './MenuSection';
+
+const TRUST_ICONS = [IconLeaf, IconShieldCheck, IconAward, IconTruck];
 import GiftingSection from './GiftingSection';
 import StallMapSection from './StallMapSection';
 import Footer from './Footer';
@@ -96,11 +99,14 @@ export default function ChikkiStorefront({ craftSlot }) {
       {/* Trust Ribbon */}
       <div className="trust-ribbon">
         <div className="container trust-grid">
-          {TRUST_ITEMS.map((item) => (
-            <div className="trust-cell" key={item}>
-              <span className="trust-diamond" /> {item}
-            </div>
-          ))}
+          {TRUST_ITEMS.map((item, idx) => {
+            const TrustIcon = TRUST_ICONS[idx] || IconShieldCheck;
+            return (
+              <div className="trust-cell" key={item}>
+                <TrustIcon size={16} className="trust-icon" /> {item}
+              </div>
+            );
+          })}
         </div>
       </div>
 

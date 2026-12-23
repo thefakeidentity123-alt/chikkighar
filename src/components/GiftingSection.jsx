@@ -1,7 +1,13 @@
 'use client';
 
 import { COMBO, CONFIG } from '../data/chikkiData';
-import { IconBrandWhatsapp, IconMinus, IconPlus, IconSparkles } from './Icons';
+import {
+  IconBrandWhatsapp,
+  IconCheck,
+  IconMinus,
+  IconPlus,
+  IconSparkles,
+} from './Icons';
 
 export default function GiftingSection({
   comboQty,
@@ -43,7 +49,10 @@ export default function GiftingSection({
               </p>
               <ul className="combo-bullets">
                 {COMBO.bullets.map((bullet) => (
-                  <li key={bullet}>✦ {bullet}</li>
+                  <li key={bullet}>
+                    <IconSparkles size={15} className="combo-bullet-icon" />
+                    {bullet}
+                  </li>
                 ))}
               </ul>
             </div>
@@ -69,7 +78,6 @@ export default function GiftingSection({
                     onClick={() => onUpdateQty(COMBO.id, -1)}
                   >
                     <IconMinus size={16} />
-                    −
                   </button>
                   <span className="qty-num" id="qty-uttarayan_combo">
                     {comboQty}
@@ -81,7 +89,6 @@ export default function GiftingSection({
                     onClick={() => onUpdateQty(COMBO.id, 1)}
                   >
                     <IconPlus size={16} />
-                    +
                   </button>
                 </div>
                 <button
@@ -105,9 +112,18 @@ export default function GiftingSection({
                 Flat <strong>15% bulk privilege</strong> for Ahmedabad offices, factories, and societies — finished with our <em>“{CONFIG.slogan}”</em> festive sleeve.
               </p>
               <ul className="bulk-list">
-                <li>• Assorted 250g / 500g curated gift sets</li>
-                <li>• Freshly batch-stamped within 24 hours</li>
-                <li>• Free direct Ahmedabad delivery</li>
+                <li>
+                  <IconCheck size={16} className="bulk-check-icon" />
+                  Assorted 250g / 500g curated gift sets
+                </li>
+                <li>
+                  <IconCheck size={16} className="bulk-check-icon" />
+                  Freshly batch-stamped within 24 hours
+                </li>
+                <li>
+                  <IconCheck size={16} className="bulk-check-icon" />
+                  Free direct Ahmedabad delivery
+                </li>
               </ul>
             </div>
             <button
@@ -116,6 +132,7 @@ export default function GiftingSection({
               id="bulkWaBtn"
               onClick={handleBulkInquiry}
             >
+              <IconBrandWhatsapp size={18} />
               Request 20+ Box Rate on WhatsApp
             </button>
           </div>

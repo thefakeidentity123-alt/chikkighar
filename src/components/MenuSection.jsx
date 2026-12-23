@@ -115,10 +115,10 @@ export default function MenuSection({
                     className="sku-inspect-pill"
                     onClick={(e) => {
                       e.stopPropagation();
-                    onInspectInHero(idx);
+                      onInspectInHero(idx);
                     }}
                   >
-                    View in 3D Hero ↑
+                    View in 3D Hero <IconArrowUp size={13} />
                   </button>
                 </div>
                 <div className="sku-content">
@@ -136,7 +136,6 @@ export default function MenuSection({
                         onClick={() => onUpdateQty(p.id, -1)}
                       >
                         <IconMinus size={16} />
-                        −
                       </button>
                       <span className="qty-num" id={`qty-${p.id}`}>
                         {cart[p.id] || 0}
@@ -148,7 +147,6 @@ export default function MenuSection({
                         onClick={() => onUpdateQty(p.id, 1)}
                       >
                         <IconPlus size={16} />
-                        +
                       </button>
                     </div>
                   </div>
@@ -157,7 +155,7 @@ export default function MenuSection({
                     className="wa-direct-btn"
                     onClick={() => onQuickOrder(p)}
                   >
-                    <IconBrandWhatsapp size={17} />
+                    <IconBrandWhatsapp size={18} />
                     1-Click Order on WhatsApp
                   </button>
                 </div>

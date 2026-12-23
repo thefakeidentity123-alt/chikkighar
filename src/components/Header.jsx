@@ -2,6 +2,7 @@
 
 import { CONFIG } from '../data/chikkiData';
 import { useIstStallStatus } from '../hooks/useIstStallStatus';
+import { IconShoppingBag } from './Icons';
 
 export default function Header() {
   const { isOpen, label } = useIstStallStatus();
@@ -34,6 +35,7 @@ export default function Header() {
             <span id="istText">{label}</span>
           </div>
           <a href="#menu" className="btn btn-wa btn-sm">
+            <IconShoppingBag size={16} />
             Order Now
           </a>
         </div>

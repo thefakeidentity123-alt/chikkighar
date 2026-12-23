@@ -2,7 +2,13 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { ALL_ITEMS, CONFIG } from '../data/chikkiData';
-import { IconArrowRight, IconBrandWhatsapp, IconX } from './Icons';
+import {
+  IconArrowRight,
+  IconBrandWhatsapp,
+  IconCopy,
+  IconSparkles,
+  IconX,
+} from './Icons';
 
 function computeTotals(cart, singleQuickItem, sleeve) {
   let count = 0;
@@ -132,9 +138,13 @@ export default function OrderDialog({
               {cartSummary.subtotal}
             </div>
             <div className="checkout-sub" id="barHint">
-              {cartSummary.freeDel
-                ? '🎉 FREE same-day Ahmedabad delivery unlocked!'
-                : `Add ₹${CONFIG.freeDeliveryMin - cartSummary.subtotal} more for FREE Ahmedabad delivery`}
+              {cartSummary.freeDel ? (
+                <>
+                  <IconSparkles size={14} /> FREE same-day Ahmedabad delivery unlocked!
+                </>
+              ) : (
+                `Add ₹${CONFIG.freeDeliveryMin - cartSummary.subtotal} more for FREE Ahmedabad delivery`
+              )}
             </div>
           </div>
           <button
@@ -143,9 +153,9 @@ export default function OrderDialog({
             id="openCartDialogBtn"
             onClick={onOpenCartDialog}
           >
-            <IconBrandWhatsapp size={17} />
+            <IconBrandWhatsapp size={18} />
+            Send Order on WhatsApp
             <IconArrowRight size={16} />
-            Send Order on WhatsApp <IconArrowRight size={16} />
           </button>
         </div>
       </div>
@@ -245,6 +255,7 @@ export default function OrderDialog({
             id="copyOrderBtn"
             onClick={handleCopyOrder}
           >
+            <IconCopy size={16} />
             Copy Text
           </button>
           <a
@@ -254,6 +265,7 @@ export default function OrderDialog({
             className="btn btn-wa btn-sm"
             id="launchWaLink"
           >
+            <IconBrandWhatsapp size={18} />
             Open WhatsApp
           </a>
         </div>

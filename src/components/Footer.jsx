@@ -1,6 +1,7 @@
 'use client';
 
 import { CONFIG } from '../data/chikkiData';
+import { IconBrandWhatsapp } from './Icons';
 
 export default function Footer() {
   function handleFooterWhatsApp(e) {
@@ -61,6 +62,7 @@ export default function Footer() {
             <a href="#menu">Collection</a>
             <a href="#gifting">Combos</a>
             <a href="#" id="footerWaBtn" onClick={handleFooterWhatsApp}>
+              <IconBrandWhatsapp size={16} />
               WhatsApp Order
             </a>
           </div>

@@ -96,6 +96,11 @@ a {
   letter-spacing: 0.05em;
 }
 
+.motto-icon {
+  vertical-align: -0.15em;
+  margin: 0 2px;
+}
+
 /* Sticky Luxury Header */
 .site-header {
   position: sticky;
@@ -427,6 +432,16 @@ a {
   letter-spacing: 0.03em;
 }
 
+.hero-footnote span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-footnote .tabler-icon {
+  color: var(--gold-bright);
+}
+
 /* 5-LAYER REAL PHOTOREALISTIC 3D DIORAMA STAGE */
 .diorama-viewport {
   position: relative;
@@ -635,11 +650,8 @@ a {
   gap: 8px;
 }
 
-.trust-diamond {
-  width: 6px;
-  height: 6px;
-  background: var(--gold);
-  transform: rotate(45deg);
+.trust-icon {
+  color: var(--gold);
   flex-shrink: 0;
 }
 
@@ -818,6 +830,9 @@ section {
   font-weight: 600;
   cursor: pointer;
   z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }
 
 .sku-inspect-pill:hover {
@@ -886,7 +901,6 @@ section {
   border: none;
   background: transparent;
   color: var(--roast);
-  font-size: 0;
   font-weight: 700;
   cursor: pointer;
   display: flex;
@@ -1010,6 +1024,16 @@ section {
   color: rgba(250, 246, 239, 0.9);
 }
 
+.combo-bullets li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.combo-bullet-icon {
+  color: var(--gold-bright);
+}
+
 .combo-foot {
   display: flex;
   align-items: center;
@@ -1072,6 +1096,16 @@ section {
   display: grid;
   gap: 8px;
   font-size: 0.9rem;
+}
+
+.bulk-list li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bulk-check-icon {
+  color: var(--roast);
 }
 
 /* Craft Pillars */
@@ -1137,6 +1171,9 @@ section {
 }
 
 .stall-row-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -1200,6 +1237,9 @@ section {
 }
 
 .map-mode-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   background: transparent;
   border: none;
   color: var(--ivory);
@@ -1245,6 +1285,9 @@ section {
 }
 
 .footer-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: var(--gold-bright);
   font-weight: 600;
 }
@@ -1303,8 +1346,15 @@ section {
 }
 
 .checkout-sub {
+  display: flex;
+  align-items: center;
+  gap: 5px;
   font-size: 0.76rem;
   color: rgba(250, 246, 239, 0.78);
+}
+
+.checkout-sub .tabler-icon {
+  color: var(--gold-bright);
 }
 
 /* Native <dialog> Modal (DNA-16 Zero-Dependency Top-Layer) */
@@ -1342,10 +1392,19 @@ dialog#orderDialog::backdrop {
 .dialog-close {
   background: transparent;
   border: none;
-  font-size: 1.6rem;
   cursor: pointer;
   color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: 8px;
   line-height: 1;
+  transition: color 0.15s ease;
+}
+
+.dialog-close:hover {
+  color: var(--obsidian);
 }
 
 .field-group {

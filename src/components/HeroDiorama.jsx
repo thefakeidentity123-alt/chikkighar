@@ -3,7 +3,13 @@
 import { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { CONFIG, HERO_PROPS, PRODUCTS } from '../data/chikkiData';
-import { IconBrandWhatsapp, IconStar } from './Icons';
+import {
+  IconArrowDown,
+  IconBrandWhatsapp,
+  IconPlus,
+  IconSparkles,
+  IconStar,
+} from './Icons';
 
 export default function HeroDiorama({
   activeFlavorIdx,
@@ -185,7 +191,9 @@ export default function HeroDiorama({
 
       <div className="container hero-grid">
         <div>
-          <div className="hero-motto-tag">✦ {CONFIG.slogan}</div>
+          <div className="hero-motto-tag">
+            <IconSparkles size={16} /> {CONFIG.slogan}
+          </div>
           <h1 className="hero-title-hi">{CONFIG.heroHindiTitle}</h1>
           <p className="hero-title-en">{CONFIG.heroEnglishTitle}</p>
           <p className="hero-copy">
@@ -214,11 +222,12 @@ export default function HeroDiorama({
               id="heroDirectWaBtn"
               onClick={() => onQuickOrder(activeProduct)}
             >
-              <IconBrandWhatsapp size={18} />
+              <IconBrandWhatsapp size={19} />
               1-Click Order on WhatsApp
             </button>
             <a href="#menu" className="btn btn-ghost-light">
               Explore Collection
+              <IconArrowDown size={16} />
             </a>
           </div>
 
@@ -274,7 +283,8 @@ export default function HeroDiorama({
                 id="specAddBtn"
                 onClick={() => onAddToCart(activeProduct)}
               >
-                + Add
+                <IconPlus size={15} />
+                Add
               </button>
             </div>
           </div>
